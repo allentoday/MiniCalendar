@@ -8,17 +8,16 @@ A tiny, native macOS menu bar calendar. One Swift file, no third-party dependenc
 
 ## Features
 
-- **Menu bar icon** showing today's date; click to open, click elsewhere to dismiss
-- **Month view** with Chinese lunar calendar, solar terms, traditional festivals, and statutory holidays (2026-2027, including make-up workdays marked 休/班)
-- **Hand-drawn circles** marking days that have your own events (public/subscribed calendars excluded, circle color follows the event's calendar)
-- **Weather** for your current location via Open-Meteo (no API key), with a temperature range bar; falls back to Nanjing if location is unavailable
-- **System calendar integration** (EventKit): two-way sync, add/edit/delete events, date-time ranges and all-day events
-- **Next 7 days** panel that follows the selected date; multi-day events in progress are pinned on top
-- **Per-calendar filters**: choose which calendars appear in the 7-day list and which get circled, picked live from your system calendars
-- **Keyboard**: arrow keys move by day/week, `T` jumps to today, `Cmd+1/2` switch months
-- **Hover tooltip** on the menu bar icon showing your next event
-- **Launch at login** toggle in the right-click menu; light/dark appearance aware
-- Reopens on today after being closed for more than 2 minutes; refreshes across midnight, wake, and time zone changes
+- **Always one click away** — today's date lives in your menu bar; click for the full calendar, click anywhere else to dismiss
+- **Made for China** — lunar dates, solar terms, traditional festivals, and 2026-2027 statutory holidays with make-up workdays (休/班) clearly marked
+- **Your days, circled by hand** — days with your own events get a hand-drawn circle in that calendar's color; public and subscribed calendars never clutter the view
+- **Weather at a glance** — current conditions and a temperature range bar for wherever you are, powered by Open-Meteo with no API key
+- **Your real calendar, in sync** — full EventKit integration: add, edit, and delete events with time ranges or all-day, right from the popover
+- **The week ahead** — a next-7-days panel that follows whichever date you select, with ongoing multi-day events pinned on top
+- **You choose what shows** — pick exactly which calendars appear in the week view and which ones get circled
+- **Keyboard friendly** — arrows move by day or week, `T` for today, `Cmd+1/2` to flip months
+- **Next event, on hover** — rest your cursor on the menu bar icon to see what's coming up
+- **Set and forget** — optional launch at login, adapts to light and dark mode, reopens on today, and stays correct across midnight, wake, and time zone changes
 
 ## Build & Install
 
