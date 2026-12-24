@@ -8,16 +8,23 @@ A tiny, native macOS menu bar calendar. One Swift file, no third-party dependenc
 
 ## Features
 
-- **Always one click away** — today's date lives in your menu bar; click for the full calendar, click anywhere else to dismiss
-- **Made for China** — lunar dates, solar terms, traditional festivals, and 2026-2027 statutory holidays with make-up workdays (休/班) clearly marked
-- **Your days, circled by hand** — days with your own events get a hand-drawn circle in that calendar's color; public and subscribed calendars never clutter the view
-- **Weather at a glance** — current conditions and a temperature range bar for wherever you are, powered by Open-Meteo with no API key
-- **Your real calendar, in sync** — full EventKit integration: add, edit, and delete events with time ranges or all-day, right from the popover
-- **The week ahead** — a next-7-days panel that follows whichever date you select, with ongoing multi-day events pinned on top
-- **You choose what shows** — pick exactly which calendars appear in the week view and which ones get circled
-- **Keyboard friendly** — arrows move by day or week, `T` for today, `Cmd+1/2` to flip months
-- **Next event, on hover** — rest your cursor on the menu bar icon to see what's coming up
-- **Set and forget** — optional launch at login, adapts to light and dark mode, reopens on today, and stays correct across midnight, wake, and time zone changes
+- **In your menu bar, out of your way** — the date, always visible; the full calendar, one click away
+- **Crafted for China** — lunar calendar, solar terms, festivals, and statutory holidays with make-up workdays, elegantly annotated
+- **Circled by hand** — days that hold your events are marked with a hand-drawn circle, so a busy month reads at a glance
+- **Weather, quietly present** — local conditions and the day's temperature range, right beside your schedule
+- **In sync with your Mac** — reads and writes your system calendars directly; add, edit, or remove events without leaving the popover
+- **A week in view** — the next seven days follow your selection, with ongoing events pinned where you'll see them
+- **Featherweight** — a single native Swift file, zero dependencies, 10-20 MB of memory
+
+## 功能
+
+- **常驻菜单栏，不打扰** — 日期一眼可见，完整日历一点即开
+- **为中国而作** — 农历、节气、传统节日、法定节假日与调休，标注得体克制
+- **手写圈标注** — 有日程的日子以手绘圆圈标记，忙闲一目了然
+- **天气相伴** — 当地天气与全天温度区间，与日程并排呈现
+- **与系统日历同步** — 直接读写 macOS 日历，弹窗内即可增删改日程
+- **一周尽览** — 未来七天随选中日期联动，跨期日程置顶提醒
+- **极致轻量** — 原生 Swift 单文件，零依赖，常驻内存仅 10–20 MB
 
 ## Build & Install
 
