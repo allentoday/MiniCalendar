@@ -2,6 +2,8 @@
 
 A tiny, native macOS menu bar calendar. One Swift file, no third-party dependencies, ~10-20 MB resident memory.
 
+![MiniCalendar](screenshot.png)
+
 ![Platform](https://img.shields.io/badge/platform-macOS%2013%2B-blue) ![Swift](https://img.shields.io/badge/Swift-AppKit-orange) ![License](https://img.shields.io/badge/license-MIT-green)
 
 > **Note:** MiniCalendar is designed primarily for users in China. The lunar calendar, solar terms, statutory holiday data (2026-2027), and make-up workday markers follow mainland China conventions, and the weather fallback city is Nanjing. Weather data itself works worldwide via Open-Meteo and follows your current location, but the calendar annotations will be most meaningful in China. The UI is in Chinese.
