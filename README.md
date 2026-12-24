@@ -31,8 +31,6 @@ open MiniCalendar.dmg
 
 Drag the app to Applications. The build is ad-hoc signed, so on first launch right-click the app and choose **Open**.
 
-Note: `AppIcon.png` is not included in this repository snapshot; drop your own 1024x1024 PNG next to the scripts before building, or remove the icon step from the build scripts.
-
 ## How it works
 
 Everything lives in a single `main.swift` (~1,000 lines) using AppKit with custom drawing — no SwiftUI, no dependencies. Lunar dates come from the system Chinese calendar; solar terms use the standard approximate formula (accurate to the day). Statutory holiday data for 2026-2027 is embedded.
